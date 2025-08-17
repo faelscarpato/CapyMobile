@@ -1,0 +1,28 @@
+{
+  "name": "CapyUniverse AI",
+  "short_name": "CapyUniverse",
+  "description": "Ecossistema de ferramentas com IA integradas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iNDgiIGZpbGw9InVybCgjZ3JhZGllbnQwX2xpbmVhcl8xXzEpIi8+CjxwYXRoIGQ9Ik05NiAxNDRDMTIwLjMwMSAxNDQgMTQwIDEyNC4zMDEgMTQwIDEwMEM1NCA3NS42OTg1IDc1LjY5ODUgNTQgOTYgNTRDMTE2LjMwMSA1NCAxMzYgNzUuNjk4NSAxMzYgMTAwQzEzNiAxMjQuMzAxIDExNi4zMDEgMTQ0IDk2IDE0NFoiIGZpbGw9IndoaXRlIi8+CjxjaXJjbGUgY3g9IjgwIiBjeT0iODgiIHI9IjgiIGZpbGw9IiMwRjE3MkEiLz4KPGNpcmNsZSBjeD0iMTEyIiBjeT0iODgiIHI9IjgiIGZpbGw9IiMwRjE3MkEiLz4KPGV5bGlwc2UgY3g9Ijk2IiBjeT0iMTA4IiByeD0iMTYiIHJ5PSI0IiBmaWxsPSIjRjk3MzE2Ii8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50MF9saW5lYXJfMV8xIiB4MT0iMCIgeTE9IjAiIHgyPSIxOTIiIHkyPSIxOTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzhCNUNGNiIvPgo8c3RvcCBvZmZzZXQ9IjAuNSIgc3RvcC1jb2xvcj0iIzNCODJGNiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxRTI5M0IiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTI4IiBmaWxsPSJ1cmwoI2dyYWRpZW50MF9saW5lYXJfMV8yKSIvPgo8cGF0aCBkPSJNMjU2IDM4NEMzMjEuNzAyIDM4NCAzNzYgMzI5LjcwMiAzNzYgMjY0QzM3NiAxOTguMjk4IDMyMS43MDIgMTQ0IDI1NiAxNDRDMTkwLjI5OCAxNDQgMTM2IDE5OC4yOTggMTM2IDI2NEMxMzYgMzI5LjcwMiAxOTAuMjk4IDM4NCAyNTYgMzg0WiIgZmlsbD0id2hpdGUiLz4KPGNpcmNsZSBjeD0iMjE2IiBjeT0iMjMyIiByPSIyNCIgZmlsbD0iIzBGMTcyQSIvPgo8Y2lyY2xlIGN4PSIyOTYiIGN5PSIyMzIiIHI9IjI0IiBmaWxsPSIjMEYxNzJBIi8+CjxlbGxpcHNlIGN4PSIyNTYiIGN5PSIyODgiIHJ4PSI0OCIgcnk9IjEyIiBmaWxsPSIjRjk3MzE2Ii8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50MF9saW5lYXJfMV8yIiB4MT0iMCIgeTE9IjAiIHgyPSI1MTIiIHkyPSI1MTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzhCNUNGNiIvPgo8c3RvcCBvZmZzZXQ9IjAuNSIgc3RvcC1jb2xvcj0iIzNCODJGNiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxRTI5M0IiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4K",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "pt-BR",
+  "dir": "ltr"
+}
