@@ -1,5 +1,5 @@
-import { Button } from "@/components/ui/button";
-import { ScrollArea } from "@/components/ui/scroll-area";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Filter } from "lucide-react";
 
 interface CategoryFilterProps {
   selectedCategory: string;
@@ -7,7 +7,7 @@ interface CategoryFilterProps {
 }
 
 const categories = [
-  { id: "all", name: "Todas" },
+  { id: "all", name: "Todas as Categorias" },
   { id: "Jurídico", name: "Jurídico" },
   { id: "Educação", name: "Educação" },
   { id: "Negócios", name: "Negócios" },
@@ -22,27 +22,28 @@ const categories = [
 
 export default function CategoryFilter({ selectedCategory, onCategoryChange }: CategoryFilterProps) {
   return (
-    <section className="animate-slide-up">
-      <h3 className="text-lg font-semibold text-white mb-4">Categorias</h3>
-      <ScrollArea className="w-full">
-        <div className="flex space-x-3 pb-2">
+    <section className="animate-slide-up px-4 mb-6">
+      <div className="flex items-center space-x-3 mb-4">
+        <Filter className="w-5 h-5 text-capy-purple" />
+        <h3 className="text-lg font-semibold text-white">Filtrar por Categoria</h3>
+      </div>
+      
+      <Select value={selectedCategory} onValueChange={onCategoryChange}>
+        <SelectTrigger className="w-full bg-capy-surface/80 border-white/20 text-white">
+          <SelectValue placeholder="Selecione uma categoria" />
+        </SelectTrigger>
+        <SelectContent className="bg-capy-surface border-white/20">
           {categories.map((category) => (
-            <Button
-              key={category.id}
-              variant={selectedCategory === category.id ? "default" : "outline"}
-              size="sm"
-              onClick={() => onCategoryChange(category.id)}
-              className={`flex-shrink-0 whitespace-nowrap ${
-                selectedCategory === category.id
-                  ? "bg-capy-purple border-capy-purple/50 text-white"
-                  : "bg-white/10 border-white/20 text-white hover:bg-white/20"
-              }`}
+            <SelectItem 
+              key={category.id} 
+              value={category.id}
+              className="text-white hover:bg-white/10 focus:bg-white/10"
             >
               {category.name}
-            </Button>
+            </SelectItem>
           ))}
-        </div>
-      </ScrollArea>
+        </SelectContent>
+      </Select>
     </section>
   );
 }
